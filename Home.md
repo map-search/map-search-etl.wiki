@@ -1,8 +1,8 @@
 Welcome to the map-search-etl wiki!
 
-Kang-heesuk commented on Oct 5 • 
-주제 : 지도 검색 실시간 트렌드
-!본 주제의 우수참가자로 선정시 'NAVER'에서 '채용전환형 인턴십'의 참여기회가 주어집니다.
+Kang-heesuk commented on Oct 5 •   
+주제 : 지도 검색 실시간 트렌드  
+!본 주제의 우수참가자로 선정시 'NAVER'에서 '채용전환형 인턴십'의 참여기회가 주어집니다.   
 
 주제선정 배경  
 트렌디한, 이슈화된, 실시간 등의 검색을 하기 위해선 score에 기반한 rank 로직이 runtime에도 필요함.  
